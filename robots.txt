@@ -60,13 +60,6 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-# ── BLOCK PURE SCRAPER / SPAM BOTS ───────────────────
-User-agent: AhrefsBot
-Disallow: /
-
-User-agent: SemrushBot
-Disallow: /
-
 User-agent: DotBot
 Disallow: /
 
